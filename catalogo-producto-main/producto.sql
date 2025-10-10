@@ -1,3 +1,4 @@
+-- Active: 1760114267742@@127.0.0.1@1521@XEPDB1@SYSTEM
 --Consultar usuario en uso
 SELECT USER FROM DUAL;
 
